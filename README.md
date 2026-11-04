@@ -56,6 +56,7 @@ I create **smart, fast, and creative digital solutions** by combining 20+ years 
 |:--- |:--- |:--- |:--- |
 | **NoteCloud** | Privacy-first note app storing notes in your own Google Drive — OCR, voice capture, PWA, 10 languages. | React · TS · Google Drive API | [Live](https://notecloudorigin.vercel.app/) |
 | **Goygoy** | Discord-style community chat with text/voice/video channels, DMs and screen sharing via LiveKit. | Next.js · LiveKit · Prisma | — |
+| **MOS FST7** | Training-programme app for a PT studio — day-by-day programmes and a rule-checked builder that blocks off-plan exercise choices, with cross-device sync. | React · TS · Neon | [Live](https://mosfst7.vercel.app) |
 
 
 ---
@@ -75,7 +76,7 @@ I create **smart, fast, and creative digital solutions** by combining 20+ years 
 | **mconew** | Bilingual (TR/EN) animated personal portfolio & CV site. | React · Vite · GSAP |
 | **mimimu** | Brand storytelling site for a handmade crochet & knitting studio. | Next.js |
 | **mos** | Marketing site for a boutique personal-training studio. | Next.js |
-| **mosfst7** | Personal FST-7 workout program viewer. | React · TS |
+| **MOS FST7** | Training-programme app for a PT studio — ready programmes plus a rule-checked program builder with Google sign-in and cloud sync. | React · TS · Neon |
 | **NoteCloud** | Privacy-first note-taking PWA that syncs directly to the user's own Google Drive. | React · TS · Google Drive API |
 | **ResolveIT** | IT helpdesk with email-to-ticket automation, AI-assisted triage and asset management. | Next.js · Prisma · Claude API |
 | **Resto Cloud POS** | Real-time restaurant POS with Kitchen Display System, table management and QR ordering. | React · TS · Supabase |
