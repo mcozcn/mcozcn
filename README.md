@@ -41,4 +41,4 @@ TypeScript, React, Next.js, Vite, Node.js, Supabase, PostgreSQL, Prisma, Tailwin
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/mucahitozcan) · [Website](https://mucahitozcan.com) · [CV](https://mucahitozcan.com/cv) · [mcozcn@gmail.com](mailto:mcozcn@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mcozcn/) · [Website](https://mucahitozcan.com) · [CV](https://mucahitozcan.com/cv) · [mcozcn@gmail.com](mailto:mcozcn@gmail.com)
