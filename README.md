@@ -6,12 +6,6 @@ I build production apps for small businesses with AI coding agents, mostly Claud
 
 <img src="https://komarev.com/ghpvc/?username=mcozcn&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 
-## Open source
-
-| Project | What it is |
-|:--- |:--- |
-| [**linkedin-agent**](https://github.com/mcozcn/linkedin-agent) | An agent that writes and posts to LinkedIn on its own, on GitHub Actions with Claude Code. Hard rules (no links, no secrets, banned names) are enforced in code even when the reviewer model approves. Engagement drafts, profile audit and analytics included. |
-
 ## Products
 
 | Project | Description | Stack | Link |
